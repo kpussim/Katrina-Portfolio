@@ -1,0 +1,1 @@
+// Individual card with tags, live/repo links and modal trigger
